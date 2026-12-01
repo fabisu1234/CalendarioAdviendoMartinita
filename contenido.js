@@ -132,13 +132,10 @@ const CONTENIDO = [
 
   {
     dia: 14,
-    tipo: "combinado",
+    tipo: "mensaje",
     ejemplo: false,
-    titulo: "Nuestra canción",
-    imagen: "img/recuerdo-ejemplo.svg",
-    alt: "Imagen de ejemplo para un recuerdo relacionado con nuestra canción.",
-    pie: "Pon aquí el nombre de esa canción tan nuestra.",
-    mensaje: "Hay canciones que son una forma de volver a ti, incluso cuando estamos lejos."
+    titulo: "Gracias",
+    mensaje: "Perdon por siempre hacerte enojar, pero gracias por siempre perdonarme. \n\nTe amo mucho🤎"
   },
 
   {
@@ -199,11 +196,10 @@ const CONTENIDO = [
 
   {
     dia: 21,
-    tipo: "cupon",
+    tipo: "mensaje",
     ejemplo: false,
-    titulo: "Atardecer para dos",
-    detalle: "Un paseo para ver caer el sol, algo rico para compartir y tiempo para conversar.",
-    condiciones: "Elegimos un día bonito y un lugar que nos guste."
+    titulo: "Feliz año y 10 meses mi vida hermosa🤎",
+    mensaje: "Un mes más junto a ti mi corazón, gracias por hacerme sentir tan feliz y amado. \n\nTe amo con todo mi corazón🤎\n\n (Ya nos queda poco para cumplir los dos años mi vida🤎🤎 jijiji)"
   },
 
   {
@@ -238,11 +234,10 @@ const CONTENIDO = [
 
   {
     dia: 25,
-    tipo: "cupon",
+    tipo: "mensaje",
     ejemplo: false,
-    titulo: "Un regalo para los dos",
-    detalle: "Un día entero dedicado a nosotros: desayuno, paseo y una sorpresa que prepararé especialmente para ti.",
-    condiciones: "Feliz Navidad, {nombre}. Pongámosle fecha juntos."
+    titulo: "Feliz navidad corazón🤎",
+    mensaje: "Feliz navidad mi vida, gracias por estar en mi vida y por hacerme sentir tan feliz.\nEsta es una de las muchas navidades que pasaremos juntos.\n\nTe amo con todo mi corazón🤎"
   },
 
   {
