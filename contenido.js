@@ -15,7 +15,7 @@ const CONTENIDO = [
     tipo: "mensaje",
     ejemplo: false,
     titulo: "Diciembre solo empieza",
-    mensaje: "El primer evento de este calendario es agradecerte mi vida por estar en otro diciembre junto a mi, te amo demasiado, muchas gracias de verdad mi vida.\nAún nos faltan muchos diciembres para disfrutar juntos pero esto recién empieza.🤎"
+    mensaje: "El primer evento de este calendario es agradecerte, mi vida, por estar en otro diciembre junto a mí. Te amo demasiado, muchas gracias de verdad, mi vida.\nAún nos faltan muchos diciembres para disfrutar juntos, pero este recién empieza.🤎"
   },
 
   {
@@ -24,7 +24,7 @@ const CONTENIDO = [
     ejemplo: false,
     titulo: "Una de mis fotos favoritas",
     imagen: "img/FotoFav.jpeg",
-    alt: "El dia anterior a halloween.",
+    alt: "El día anterior a Halloween.",
     pie: "Una de mis fotos favoritas de nosotros. Te amo.🤎"
   },
 
@@ -41,7 +41,7 @@ const CONTENIDO = [
     dia: 4,
     tipo: "combinado",
     ejemplo: false,
-    titulo: "Nuestra ultima aventura vivida",
+    titulo: "Nuestra última aventura vivida",
     imagen: "img/Nosotros2.jpeg",
     alt: "Foto día concierto",
     pie: "Un recuerdo que siempre tendré",
@@ -49,33 +49,33 @@ const CONTENIDO = [
   },
 
   {
-  dia: 5,
-  tipo: "mensaje",
-  ejemplo: false,
-  titulo: "Una canción para ti",
-  mensaje: "Esta canción me recuerda a ti siempre que la escuchomi vida hermosa. 🤎",
-  enlace: "https://www.youtube.com/watch?v=_3GKsIFtEoE",
-  textoEnlace: "Escucha esta canción ♡"
+    dia: 5,
+    tipo: "mensaje",
+    ejemplo: false,
+    titulo: "Una canción para ti",
+    mensaje: "Esta canción me recuerda a ti siempre que la escucho, mi vida hermosa. 🤎",
+    enlace: "https://www.youtube.com/watch?v=_3GKsIFtEoE",
+    textoEnlace: "Escucha esta canción ♡"
   },
 
   {
-  dia: 6,
-  tipo: "enlace",
-  ejemplo: false,
-  titulo: "Por si estás aburrida",
-  mensaje: "No es necesario que la veas, pero si estás aburrida si",
-  enlace: "https://www.youtube.com/watch?v=G6ID6U4Xd7k",
-  textoEnlace: "Ver pelicula 👀"
+    dia: 6,
+    tipo: "enlace",
+    ejemplo: false,
+    titulo: "Por si estás aburrida",
+    mensaje: "No es necesario que la veas, pero si estás aburrida, sí.",
+    enlace: "https://www.youtube.com/watch?v=G6ID6U4Xd7k",
+    textoEnlace: "Ver película 👀"
   },
 
   {
     dia: 7,
     tipo: "foto",
     ejemplo: false,
-    titulo: "Nuestras ultimas vacaciones juntos",
+    titulo: "Nuestras últimas vacaciones juntos",
     imagen: "img/Nosotros.jpeg",
-    alt: "Imágen de nuestras vacaciones",
-    pie: "Nuestras vacaiones en pichidangui. Que son un recuerdo muy bonito. Te amo🤎"
+    alt: "Imagen de nuestras vacaciones",
+    pie: "Nuestras vacaciones en Pichidangui, que son un recuerdo muy bonito. Te amo🤎"
   },
 
   {
@@ -90,8 +90,8 @@ const CONTENIDO = [
     dia: 9,
     tipo: "mensaje",
     ejemplo: false,
-    titulo: "Hoy el mensaje es mio casi para mi",
-    mensaje: "Hoy es mi último día de clases en la u de este semestre, me gustó tener este proceso junto a ti, auque aveces yo me comportara de manera irritable, Lo siento. Te amo mi vida hermosa.🤎(probalemente esté nervioso y estresado por la nota, peldon)"
+    titulo: "Hoy el mensaje es mío, casi para mí",
+    mensaje: "Hoy es mi último día de clases en la U de este semestre. Me gustó tener este proceso junto a ti, aunque a veces yo me comportara de manera irritable, lo siento. Te amo, mi vida hermosa.🤎 (Probablemente esté nervioso y estresado por la nota, perdón)"
   },
 
   {
@@ -99,7 +99,7 @@ const CONTENIDO = [
     tipo: "cupon",
     ejemplo: false,
     titulo: "Un pastelito riquito",
-    detalle: "Tú eliges el postre. Tu y yo de comerlo jeje.",
+    detalle: "Tú eliges el postre. Tú y yo de comerlo, jeje.",
     condiciones: "Válido para un postre en nuestra tienda favorita de pastelitos. Sin fecha de vencimiento."
   },
 
@@ -116,7 +116,7 @@ const CONTENIDO = [
     tipo: "mensaje",
     ejemplo: false,
     titulo: "Una canción para ti",
-    mensaje: "Esta cancion me recuerda a cuando estabamos recien empezando y me estabas encantando. 🤎",
+    mensaje: "Esta canción me recuerda a cuando estábamos recién empezando y me estabas encantando. 🤎",
     enlace: "https://open.spotify.com/intl-es/track/0pfpeTGQOWlGp6YUUbBD42?si=d7a2eaeca09a4537",
     textoEnlace: "Escucha esta canción ♡"
   },
