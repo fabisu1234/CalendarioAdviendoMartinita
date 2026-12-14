@@ -185,7 +185,7 @@ const Calendario = (() => {
       mostrarModal({ titulo: "Un poquito de paciencia", descripcion: "Estoy preparando algo bonito para este día. Vuelve a intentarlo pronto.", accion: "Volver al calendario" });
       return;
     }
-    const tipos = { mensaje: "Una cartita para ti", foto: "Un recuerdo nuestro", cupon: "Un plan para los dos", combinado: "Un pedacito de nosotros", enlace: "Un enlace especial para ti" };
+    const tipos = { mensaje: "Una cartita para ti", foto: "🤎", cupon: "Un plan para los dos", combinado: "🤎", enlace: "Un enlace especial para ti" };
     mostrarModal({ titulo: Calendario.personalizar(contenido.titulo), descripcion: tipos[contenido.tipo] || "Una sorpresa para ti", etiqueta: `${dia} de diciembre · ${especiales[dia] || "Con mucho cariño"}`, simbolo: especiales[dia] ? "star" : "heart" });
     if (contenido.ejemplo) cuerpo.append(crear("span", "example-label", "Contenido de ejemplo · para personalizar"));
     if (contenido.tipo === "foto" || contenido.tipo === "combinado") agregarFoto(contenido);

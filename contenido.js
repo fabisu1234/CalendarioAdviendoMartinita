@@ -143,55 +143,55 @@ const CONTENIDO = [
     tipo: "mensaje",
     ejemplo: false,
     titulo: "La mitad del camino",
-    mensaje: "Ya vamos a la mitad de este diciembre, {nombre}. Y todavía me quedan muchas formas de decirte lo feliz que me hace compartir la vida contigo."
+    mensaje: "Ya vamos a la mitad de este diciembre amor. Y todavía me quedan muchas formas de decirte lo feliz que me hace compartir la vida contigo. \n\n Te amo mucho🤎"
   },
 
   {
     dia: 16,
     tipo: "foto",
     ejemplo: false,
-    titulo: "Ese abrazo",
-    imagen: "img/recuerdo-ejemplo.svg",
-    alt: "Imagen de ejemplo para una fotografía de un abrazo.",
-    pie: "Reemplaza por una foto de ese abrazo que se sintió como hogar."
+    titulo: "Un saludito",
+    imagen: "img/Kenny.jpeg",
+    alt: "Foto Kennito",
+    pie: "El Kenny te manda un saludito y te recuerda que te ama mucho porque cada vez que llegas llora mucho por verte. 🤎 \n\n (Y yo también te amo mucho mi vida hermosa🤎)"
   },
 
   {
     dia: 17,
     tipo: "cupon",
     ejemplo: false,
-    titulo: "Algo rico, juntos",
-    detalle: "Cocinemos una receta nueva. Incluye prueba de sabor y permiso para dejar la cocina un poquito desordenada.",
-    condiciones: "La receta se decide entre los dos."
+    titulo: "Un jueguito juntos",
+    detalle: "Jugamos un juego de mesa o de cartas o de computador o lo que sea pero tu lo eliges y juegamos juntitos corazón.",
+    condiciones: "Debe ser un juego que ya tengamos y que podamos jugar juntos. Sin fecha de vencimiento."
   },
 
   {
     dia: 18,
     tipo: "mensaje",
     ejemplo: false,
-    titulo: "Una promesa chiquitita",
-    mensaje: "Prometo seguir buscando momentos para nosotros. Una caminata, una once rica, una conversación sin mirar el reloj."
+    titulo: "Momentos pequeñitos",
+    mensaje: "Me encanta crear y guardar memorias contigo, aunque sean momentos pequeños o simples. Me gusta mucho tenerlos y saber que te tengo a ti para vivir mas de ellos. \n\nTe amo mucho mi vida hermosa🤎"
   },
 
   {
     dia: 19,
     tipo: "combinado",
     ejemplo: false,
-    titulo: "Nuestra aventura pendiente",
-    imagen: "img/recuerdo-ejemplo.svg",
-    alt: "Ilustración de ejemplo para el lugar de nuestra próxima aventura.",
-    pie: "Aquí puede ir una foto de ese destino que soñamos.",
-    mensaje: "Todavía hay muchos lugares que quiero conocer. Y en mis planes favoritos siempre apareces tú."
+    titulo: "Agradecido de tenerte",
+    imagen: "img/AgradecidoDeTenerte.jpeg",
+    alt: "Fotito Martinita",
+    pie: "Con esta foto estoy agradecito de tenerte a mi lado🤎",
+    mensaje: "Esta es una de las muchas fotos que tengo que digo: 'que afortunado soy de tenerla a mi lado' Te ves hermosa aunque vinieras de clases y cansada. \n\nTe amo mucho mi corazón🤎"
   },
 
   {
     dia: 20,
     tipo: "foto",
     ejemplo: false,
-    titulo: "Así de simple",
-    imagen: "img/recuerdo-ejemplo.svg",
-    alt: "Ilustración de ejemplo para una foto espontánea de los dos.",
-    pie: "Un momento sin pose, de esos que vale la pena guardar."
+    titulo: "Otro saludito",
+    imagen: "img/Lukito.jpeg",
+    alt: "Una foto del Lukito",
+    pie: "Mida el tambien te manda un saludito, dice que te ama muccho y gracias por ser una muy buena mamá jijij🤎"
   },
 
   {
@@ -207,20 +207,17 @@ const CONTENIDO = [
     tipo: "mensaje",
     ejemplo: false,
     titulo: "Mi parte favorita",
-    mensaje: "Mi parte favorita de muchos días es contarte lo que me pasó y escuchar lo tuyo. Me gusta ser parte de tu mundo, {nombre}."
+    mensaje: "Mi parte favorita de muchos días es contarte lo que me pasó y escuchar lo tuyo. Me gusta ser parte de tu mundo corazón \n\n Te amo muuuucho🤎."
   },
 
   {
     dia: 23,
-    tipo: "combinado",
+    tipo: "mensaje",
     ejemplo: false,
-    titulo: "Casi es Navidad",
-    imagen: "img/recuerdo-ejemplo.svg",
-    alt: "Ilustración de ejemplo para un recuerdo navideño juntos.",
-    pie: "Nuestra pequeña tradición navideña.",
-    mensaje: "Las luces están lindas, pero ninguna le gana a la emoción de compartir esta Navidad contigo."
+    titulo: "Casi es navidad ",
+    mensaje: "Ya falta poquitito para navidad pero me emociona saber que te tengo siempre conmigo. Aunque problemente no la pasemos juntos, me gusta saber que te tengo a ti y que nos tenemos para todo. \n\nTe amo mucho mi vida🤎"
   },
-
+//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
   {
     dia: 24,
     tipo: "combinado",
@@ -239,7 +236,7 @@ const CONTENIDO = [
     titulo: "Feliz navidad corazón🤎",
     mensaje: "Feliz navidad mi vida, gracias por estar en mi vida y por hacerme sentir tan feliz.\nEsta es una de las muchas navidades que pasaremos juntos.\n\nTe amo con todo mi corazón🤎"
   },
-
+//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
   {
     dia: 26,
     tipo: "foto",
@@ -254,19 +251,19 @@ const CONTENIDO = [
     dia: 27,
     tipo: "mensaje",
     ejemplo: false,
-    titulo: "Sin ninguna ocasión",
-    mensaje: "Hoy no hace falta una fecha especial. Solo quería recordarte que te quiero y que me encanta tenerte en mi vida."
+    titulo: "Feliz NO cumpleaños",
+    mensaje: "Hoy te quiero celebrar por un día mas de vida y NO cumpleaños \nQue tengas un dia hermoso \n\n Te amo muucho mi vida🤎"
   },
 
   {
     dia: 28,
     tipo: "cupon",
     ejemplo: false,
-    titulo: "Una once sin apuro",
-    detalle: "Tu pancito favorito, algo calentito y una tarde para ponernos al día con calma.",
-    condiciones: "Incluye repetición de abrazos, si tú quieres."
+    titulo: "Una peliculita a tu elección",
+    detalle: "Ahora te toca elegir la película y que la veamos juntitos jijij",
+    condiciones: "Puede ser de cine o de streaming. Sin fecha de vencimiento."
   },
-
+//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
   {
     dia: 29,
     tipo: "foto",
@@ -276,7 +273,7 @@ const CONTENIDO = [
     alt: "Ilustración de ejemplo para el recuerdo favorito del año.",
     pie: "Reemplaza esta imagen por tu foto favorita de nosotros este año."
   },
-
+//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
   {
     dia: 30,
     tipo: "combinado",
@@ -287,7 +284,7 @@ const CONTENIDO = [
     pie: "Nuestros planes siguen creciendo.",
     mensaje: "No sé qué traerá el próximo año, pero me emociona pensar en las cosas que todavía podemos vivir juntos."
   },
-
+//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
   {
     dia: 31,
     tipo: "mensaje",
