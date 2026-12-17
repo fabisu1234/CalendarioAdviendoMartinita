@@ -40,7 +40,12 @@ const Calendario = (() => {
       return new Set(Array.isArray(datos) ? datos.filter(d => Number.isInteger(d) && d >= 1 && d <= 31) : []);
     } catch { return new Set(); }
   }
-  return Object.freeze({ leerFechaSimulada, fechaActual, diaCivil, estado, personalizar, validarEnlace, leerAbiertos });
+  // Los cupones de días futuros o sin abrir siguen guardando su sorpresa.
+  function cuponesAbiertos(contenidos, abiertos, fecha) {
+    return contenidos.filter(item => item.tipo === "cupon" && abiertos.has(item.dia) && estado(item.dia, fecha).disponible)
+      .slice().sort((a, b) => a.dia - b.dia);
+  }
+  return Object.freeze({ leerFechaSimulada, fechaActual, diaCivil, estado, personalizar, validarEnlace, leerAbiertos, cuponesAbiertos });
 })();
 
 // Inicio de la interfaz. Los contenidos permanecen en JS hasta abrir una puerta.
@@ -56,6 +61,9 @@ const Calendario = (() => {
     guardar(sufijo, valor) { try { localStorage.setItem(`${clave}:${sufijo}`, valor); } catch { /* Sigue funcionando sin persistencia. */ } }
   };
   let abiertos = Calendario.leerAbiertos(almacenamiento.leer("abiertos"));
+  let canjeados = Calendario.leerAbiertos(almacenamiento.leer("canjeados"));
+  const panelCupones = $("#cupones");
+  const listaCupones = $("#lista-cupones");
   let abriendo = false;
   let ultimoFoco = null;
   let pararConfeti = () => {};
@@ -113,6 +121,51 @@ const Calendario = (() => {
     if (ultimoFoco?.isConnected) ultimoFoco.focus({ preventScroll: true });
   });
 
+  function actualizarCupones(fecha = Calendario.fechaActual()) {
+    const cupones = Calendario.cuponesAbiertos(CONTENIDO, abiertos, fecha);
+    const usados = cupones.filter(cupon => canjeados.has(cupon.dia)).length;
+    const disponibles = cupones.length - usados;
+    const foco = panelCupones.contains(document.activeElement) ? document.activeElement.id : null;
+    $("#resumen-cupones").textContent = `${disponibles} ${disponibles === 1 ? "disponible" : "disponibles"} · ${usados} ${usados === 1 ? "canjeado" : "canjeados"}`;
+    $("#cupones-vacios").hidden = cupones.length > 0;
+    listaCupones.hidden = cupones.length === 0;
+    listaCupones.replaceChildren();
+    for (const cupon of cupones) {
+      const canjeado = canjeados.has(cupon.dia);
+      const titulo = Calendario.personalizar(cupon.titulo);
+      const tarjeta = crear("li", `coupon-card${canjeado ? " is-redeemed" : ""}`);
+      tarjeta.dataset.cuponDia = cupon.dia;
+      const fechaCupon = crear("p", "coupon-date", `${cupon.dia} de diciembre`);
+      const encabezado = crear("h3", "coupon-title", titulo);
+      encabezado.id = `cupon-titulo-${cupon.dia}`;
+      tarjeta.setAttribute("aria-labelledby", encabezado.id);
+      tarjeta.append(fechaCupon, encabezado);
+      if (cupon.detalle) tarjeta.append(crear("p", "coupon-detail", Calendario.personalizar(cupon.detalle)));
+      if (cupon.condiciones) tarjeta.append(crear("p", "coupon-condition", Calendario.personalizar(cupon.condiciones)));
+      const etiqueta = crear("label", "coupon-toggle");
+      const casilla = crear("input");
+      casilla.type = "checkbox";
+      casilla.id = `cupon-canjeado-${cupon.dia}`;
+      casilla.checked = canjeado;
+      casilla.setAttribute("aria-label", `${canjeado ? "Volver a dejar disponible" : "Marcar como canjeado"}: ${titulo}`);
+      casilla.addEventListener("change", () => {
+        // Revalidar la fecha también al canjear, por si cambió el reloj.
+        const habilitado = Calendario.cuponesAbiertos(CONTENIDO, abiertos, Calendario.fechaActual()).some(item => item.dia === cupon.dia);
+        if (habilitado) {
+          if (casilla.checked) canjeados.add(cupon.dia);
+          else canjeados.delete(cupon.dia);
+          almacenamiento.guardar("canjeados", JSON.stringify([...canjeados]));
+        }
+        actualizarCupones();
+      });
+      etiqueta.append(casilla, crear("span", "", canjeado ? "Canjeado" : "Marcar como canjeado"));
+      tarjeta.append(etiqueta);
+      listaCupones.append(tarjeta);
+    }
+    // Mantener el foco permite marcar y desmarcar varios cupones con teclado.
+    if (foco) document.getElementById(foco)?.focus({ preventScroll: true });
+  }
+
   function actualizar() {
     const fecha = Calendario.fechaActual();
     ultimoDia = String(Calendario.diaCivil(fecha));
@@ -142,6 +195,7 @@ const Calendario = (() => {
     $("#progreso").textContent = `${total} de 31 sorpresas abiertas`;
     $("#barra-progreso").style.width = `${total / 31 * 100}%`;
     $(".progress-track").setAttribute("aria-valuenow", total);
+    actualizarCupones(fecha);
   }
 
   function agregarFoto(contenido) {
@@ -259,8 +313,9 @@ const Calendario = (() => {
   document.addEventListener("visibilitychange", () => { if (!document.hidden) comprobarDia(); });
   window.addEventListener("focus", comprobarDia);
   window.addEventListener("storage", evento => {
-    if (evento.key === `${clave}:abiertos` || evento.key === null) {
+    if (evento.key === `${clave}:abiertos` || evento.key === `${clave}:canjeados` || evento.key === null) {
       abiertos = Calendario.leerAbiertos(almacenamiento.leer("abiertos"));
+      canjeados = Calendario.leerAbiertos(almacenamiento.leer("canjeados"));
       actualizar();
     }
   });
