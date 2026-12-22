@@ -33,6 +33,7 @@
         </div>
         <div class="hero-art"><img src="img/pueblo.svg" alt="Una casita de jengibre iluminada, rodeada de pinos, regalos y nieve bajo las estrellas." width="640" height="500"></div>
       </section>
+      <div class="calendar-layout">
       <section class="calendar-section" aria-label="Calendario de sorpresas" id="calendario">
         <div class="calendar-heading"><div class="date-badge"><svg aria-hidden="true"><use href="#i-calendar"/></svg><span id="fecha-actual"></span></div></div>
         <div class="calendar-meta"><p id="estado-fecha" role="status"></p><p class="progress-text"><svg aria-hidden="true"><use href="#i-heart"/></svg><span id="progreso">0 de 31 sorpresas abiertas</span></p></div>
@@ -41,6 +42,15 @@
         <div class="calendar-grid" id="puertas" aria-label="Puertas del 1 al 31 de diciembre"></div>
         <div class="legend"><span><i class="legend-dot available-dot"></i>Lista para abrir</span><span><svg aria-hidden="true"><use href="#i-lock"/></svg>Aún es un secreto</span><span><svg aria-hidden="true"><use href="#i-check"/></svg>Un recuerdo abierto</span></div>
       </section>
+        <aside class="coupons-panel" id="cupones" aria-labelledby="cupones-titulo">
+          <div class="coupons-heading"><svg aria-hidden="true"><use href="#i-gift"/></svg><h2 id="cupones-titulo">Tus cupones</h2></div>
+          <p class="coupons-intro">Los planes que ya descubriste, guardaditos aquí para disfrutarlos juntos.</p>
+          <p class="coupons-summary" id="resumen-cupones" role="status">0 disponibles</p>
+          <p class="coupons-empty" id="cupones-vacios">Abre una puertita con cupón y aparecerá aquí. Cada plan tiene su momento. ♡</p>
+          <ul class="coupons-list" id="lista-cupones" aria-label="Cupones abiertos"></ul>
+          <p class="coupons-hint">Marca los que ya disfrutamos. Puedes desmarcarlos si te equivocas.</p>
+        </aside>
+      </div>
       <section class="little-note"><svg aria-hidden="true"><use href="#i-heart"/></svg><p>Lo más bonito de diciembre<br>es poder compartirlo <em>contigo.</em></p><span id="firma-pie"></span></section>
     </main>
     <footer>GUARDA ESTE RINCONCITO. SIEMPRE PUEDES VOLVER. <span aria-hidden="true">✧</span> <span id="anio-pie"></span></footer>

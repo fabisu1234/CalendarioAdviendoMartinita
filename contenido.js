@@ -207,7 +207,7 @@ const CONTENIDO = [
     tipo: "mensaje",
     ejemplo: false,
     titulo: "Mi parte favorita",
-    mensaje: "Mi parte favorita de muchos días es contarte lo que me pasó y escuchar lo tuyo. Me gusta ser parte de tu mundo corazón \n\n Te amo muuuucho🤎."
+    mensaje: "Mi parte favorita de muchos días es contarte lo que me pasó y escuchar lo tuyo. Me gusta ser parte de tu mundo y que tu seas parte del mío. \n\n Te amo muuuucho🤎."
   },
 
   {
@@ -217,34 +217,33 @@ const CONTENIDO = [
     titulo: "Casi es navidad ",
     mensaje: "Ya falta poquitito para navidad pero me emociona saber que te tengo siempre conmigo. Aunque problemente no la pasemos juntos, me gusta saber que te tengo a ti y que nos tenemos para todo. \n\nTe amo mucho mi vida🤎"
   },
-//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
+
   {
     dia: 24,
-    tipo: "combinado",
+    tipo: "mensaje",
     ejemplo: false,
-    titulo: "Mi deseo de Nochebuena",
-    imagen: "img/recuerdo-ejemplo.svg",
-    alt: "Ilustración de ejemplo para nuestra foto especial de Nochebuena.",
-    pie: "Una noche para estar cerquita.",
-    mensaje: "Esta noche mi deseo es sencillo: que te sientas querida, acompañada y feliz. Gracias por ser parte de mi Navidad, {nombre}."
+    titulo: "Casi es noche buena",
+    mensaje: "Hoy es noche buena y lo pasaremos algo lejos, pero no veremos pronto mi vida. Quiero recordarte nuevamente que estoy muy agradecido de estar compartiendo mi vida contigo y de saber que tengo un futuro contigo donde estamos juntos y viviendo juntos. \n\nTe amo con todo mi corazón🤎."
   },
 
   {
-    dia: 25,
-    tipo: "mensaje",
-    ejemplo: false,
-    titulo: "Feliz navidad corazón🤎",
-    mensaje: "Feliz navidad mi vida, gracias por estar en mi vida y por hacerme sentir tan feliz.\nEsta es una de las muchas navidades que pasaremos juntos.\n\nTe amo con todo mi corazón🤎"
+  dia: 25,
+  tipo: "mensaje",
+  ejemplo: false,
+  titulo: "Feliz navidad corazón🤎",
+  mensaje: "Feliz navidad mi vida, gracias por estar en mi vida y por hacerme sentir tan feliz.\nEsta es una de las muchas navidades que pasaremos juntos.\n\nTe amo con todo mi corazón🤎 \n\n La contraseña es 'MartiFabi2026'",
+  enlace: "https://fabisu1234.github.io/CartasFamilia/",
+  textoEnlace: "La cartita que te tenía preparada 🤎"
   },
-//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
+
   {
     dia: 26,
-    tipo: "foto",
+    tipo: "enlace",
     ejemplo: false,
-    titulo: "Lo que queda de la fiesta",
-    imagen: "img/recuerdo-ejemplo.svg",
-    alt: "Ilustración de ejemplo para una foto de nuestra celebración.",
-    pie: "Aquí irá una foto de esta Navidad. Un recuerdo recién estrenado."
+    titulo: "La cancion que me recuerda a nosotros",
+    mensaje: "Esta es una de las cuantas canciones que me recuerdan a ti y a nosotros juntos.\n Puede que no sea la canción mas romantica del mundo pero me recuerda a nosotros. \n\n Te amo con todo mi corazón🤎",
+    enlace: "https://open.spotify.com/intl-es/track/5Ohxk2dO5COHF1krpoPigN?si=75f0912763314915",
+    textoEnlace: "Nuestra canción ♡"
   },
 
   {
@@ -263,33 +262,33 @@ const CONTENIDO = [
     detalle: "Ahora te toca elegir la película y que la veamos juntitos jijij",
     condiciones: "Puede ser de cine o de streaming. Sin fecha de vencimiento."
   },
-//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
+
   {
     dia: 29,
     tipo: "foto",
     ejemplo: false,
-    titulo: "El recuerdo que eliges tú",
-    imagen: "img/recuerdo-ejemplo.svg",
-    alt: "Ilustración de ejemplo para el recuerdo favorito del año.",
-    pie: "Reemplaza esta imagen por tu foto favorita de nosotros este año."
+    titulo: "Otra de mis fotos favoritas nuestras",
+    imagen: "img/Juntitos.jpeg",
+    alt: "Fotito de una bonita",
+    pie: "Esa hermosa carita me hace estar agradecido de tenerte siempre en mi vida. Te amo🤎"
   },
-//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
+ 
   {
     dia: 30,
     tipo: "combinado",
     ejemplo: false,
-    titulo: "Todo lo que viene",
-    imagen: "img/recuerdo-ejemplo.svg",
+    titulo: "Seguir viendote ",
+    imagen: "img/Hermosa.jpeg",
     alt: "Ilustración de ejemplo para una foto que represente nuestros próximos sueños.",
-    pie: "Nuestros planes siguen creciendo.",
-    mensaje: "No sé qué traerá el próximo año, pero me emociona pensar en las cosas que todavía podemos vivir juntos."
+    pie: "Tus ojos hermosos",
+    mensaje: "No se que nos depara el futuro, pero solo se que quiero seguir viendo esos ojos hermosos siempre y que me sigas amando como siempre y como yo te amo a ti. \n\n Te amo mi vida🤎"
   },
-//FALTAAAAAAAAAAAAAAAAAAAAAAAAAAA 
+
   {
     dia: 31,
     tipo: "mensaje",
     ejemplo: false,
-    titulo: "Contigo, un año más",
-    mensaje: "{nombre}, gracias por cada recuerdo de este año. Por las risas, los abrazos y los días sencillos que hiciste especiales.\nSe terminan las puertitas, pero las ganas de sorprenderte siguen. Que el próximo año nos encuentre construyendo más momentos bonitos.\nTe quiero, hoy y en todo lo que viene."
+    titulo: "Por muchos más años juntos",
+    mensaje: "Ya está por ser año nuevo y sólo te quiero agradecer lo felíz que me hiciste durante este año, soy el hombre más afortunado por tenerte en mi vida, gracias por cada picosegundo que pasamos juntos y por cada picosegundo que me amaste. \nEn nuestro próximo año juntos construiremos muchos recuerdos hermosos juntos.\n\n Te amo mi vida🤎"
   },
 ];

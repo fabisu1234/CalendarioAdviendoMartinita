@@ -149,3 +149,12 @@ Adviento/
 Para ejecutar las pruebas de lógica con Node instalado: `node --test pruebas/calendario.test.cjs`. Node solo se usa para las pruebas; la web publicada funciona con HTML, CSS y JavaScript vanilla.
 
 El bloqueo es parte de la experiencia del regalo, no un mecanismo de privacidad: aunque el contenido bloqueado nunca se inserta en el DOM, los archivos JavaScript son descargables y el reloj del dispositivo puede cambiarse. Un sitio estático público permite acceder a sus fotos y textos a quien conozca sus rutas. Evita incluir contenido que necesite protección real.
+
+
+## Cupones abiertos y canjeados
+
+El apartado «Tus cupones» aparece a la derecha del calendario en escritorio y debajo en celular. Incluye automáticamente los días de `tipo: "cupon"` que ya se hayan abierto y cuya fecha haya llegado. También reconoce los días abiertos antes de esta actualización.
+
+Marca «Marcar como canjeado» para tachar un cupón. Puedes desmarcarlo para dejarlo disponible otra vez. El estado se guarda con localStorage en el mismo navegador y se actualiza entre las pestañas del calendario. No se sincroniza entre teléfonos; al borrar los datos del sitio se pierde el registro local. Si el navegador bloquea el almacenamiento, funciona durante la sesión.
+
+Para publicar esta actualización, sube juntos `index.html`, `script.js` y `style.css`. Los textos y el tipo de cada cupón siguen editándose en `contenido.js`.
