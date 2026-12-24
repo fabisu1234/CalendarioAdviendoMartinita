@@ -231,7 +231,7 @@ const CONTENIDO = [
   tipo: "mensaje",
   ejemplo: false,
   titulo: "Feliz navidad corazón🤎",
-  mensaje: "Feliz navidad mi vida, gracias por estar en mi vida y por hacerme sentir tan feliz.\nEsta es una de las muchas navidades que pasaremos juntos.\n\nTe amo con todo mi corazón🤎 \n\n La contraseña es 'MartiFabi2026'",
+  mensaje: "Feliz navidad mi vida, gracias por estar en mi vida y por hacerme sentir tan feliz.\nEsta es una de las muchas navidades que pasaremos juntos.\n\nTe amo con todo mi corazón🤎 \n\n La contraseña es 'Pololita_Y_Pololito'",
   enlace: "https://fabisu1234.github.io/CartasFamilia/",
   textoEnlace: "La cartita que te tenía preparada 🤎"
   },
